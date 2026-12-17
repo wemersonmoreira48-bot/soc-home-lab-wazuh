@@ -1,0 +1,8 @@
+*.csv
+*.log
+*.env
+*.pem
+*.key
+*.png
+*.webp
+__pycache__/
